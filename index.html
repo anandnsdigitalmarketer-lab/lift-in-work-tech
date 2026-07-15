@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lift In Work Tech | Engineered Creativity</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Sora:wght@100..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#2f3133",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dadadc",
+                    "primary-fixed": "#ffdbcc",
+                    "surface-bright": "#f9f9fc",
+                    "surface-container-high": "#e8e8ea",
+                    "surface-container-highest": "#e2e2e5",
+                    "surface": "#f9f9fc",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#eeeef0",
+                    "tertiary-fixed": "#e1e3e4",
+                    "outline-variant": "#e0c0b2",
+                    "primary-fixed-dim": "#ffb694",
+                    "primary": "#a14000",
+                    "secondary-fixed": "#dbe4ea",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed": "#151d21",
+                    "on-error": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "background": "#f9f9fc",
+                    "on-primary-fixed-variant": "#7b2f00",
+                    "on-surface-variant": "#584238",
+                    "surface-variant": "#e2e2e5",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#5d656b",
+                    "secondary-container": "#dbe4ea",
+                    "inverse-primary": "#ffb694",
+                    "surface-container-low": "#f3f3f6",
+                    "tertiary": "#5c5f60",
+                    "on-background": "#1a1c1e",
+                    "on-tertiary-fixed": "#191c1d",
+                    "on-primary-fixed": "#351000",
+                    "tertiary-fixed-dim": "#c5c7c8",
+                    "secondary": "#575f65",
+                    "surface-tint": "#a14000",
+                    "inverse-on-surface": "#f0f0f3",
+                    "on-surface": "#1a1c1e",
+                    "on-tertiary-container": "#2b2e2f",
+                    "on-tertiary-fixed-variant": "#454748",
+                    "outline": "#8c7166",
+                    "on-primary-container": "#521d00",
+                    "primary-container": "#f26d21",
+                    "on-secondary-fixed-variant": "#40484d",
+                    "on-secondary": "#ffffff",
+                    "tertiary-container": "#939596",
+                    "secondary-fixed-dim": "#bfc8ce"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-lg": "48px",
+                    "stack-xl": "96px",
+                    "margin-mobile": "24px",
+                    "stack-sm": "8px",
+                    "container-max": "1280px",
+                    "stack-md": "24px",
+                    "margin-desktop": "64px",
+                    "gutter": "32px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Sora"],
+                    "display-lg": ["Sora"],
+                    "label-caps": ["JetBrains Mono"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-lg": ["Sora"],
+                    "body-md": ["Hanken Grotesk"],
+                    "button": ["Sora"],
+                    "headline-lg-mobile": ["Sora"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .project-card:hover .project-image {
+            transform: scale(1.05);
+        }
+        .animate-underline {
+            position: relative;
+        }
+        .animate-underline::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 50%;
+            background-color: #f26d21;
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        .animate-underline:hover::after {
+            width: 100%;
+        }
+        .custom-shadow {
+            box-shadow: 0 20px 40px rgba(44, 52, 57, 0.08);
+        }
+        body {
+            background-color: #f9f9fc;
+            overflow-x: hidden;
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 70% 30%, rgba(242, 109, 33, 0.05) 0%, transparent 50%);
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: inline-flex;
+            animation: marquee 30s linear infinite;
+            width: max-content;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 right-0 w-full z-50 flex justify-between items-center px-6 md:px-[64px] h-20 max-w-[1280px] mx-auto bg-surface/70 backdrop-blur-md border-b border-surface-container">
+<a href="index.html" class="flex items-center gap-2.5 group">
+  <svg class="h-8 w-auto" viewBox="0 0 160 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g transform="skewX(-22) translate(25, 0)">
+      <path d="M 20 20 L 20 80 L 75 80 L 75 20 L 100 80 L 100 20 L 125 80 L 125 20" 
+            stroke="#f26d21" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="10" />
+      <path d="M 47 35 L 47 70" 
+            stroke="#f26d21" stroke-width="12" stroke-linecap="square" />
+    </g>
+  </svg>
+  <div class="flex flex-col leading-none font-bold text-on-surface font-headline-md tracking-tight">
+    <span class="text-[13px] uppercase font-extrabold tracking-wide">Lift In</span>
+    <span class="text-[13px] uppercase font-extrabold tracking-wide text-primary-container">Work Tech</span>
+  </div>
+</a>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-md text-body-md" href="index.html">Portfolio</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="services.html">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="process.html">Process</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="about.html">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<a href="https://wa.me/919048355792?text=Hello!%20I%20would%20like%20to%20schedule%20a%20consultation%20with%20Lift%20In%20Work%20Tech." target="_blank" rel="noopener noreferrer" class="bg-primary-container text-white px-6 py-2.5 rounded font-button text-button hover:scale-95 transition-transform flex items-center justify-center">
+                Get Started
+</a>
+<button id="mobile-menu-toggle" class="md:hidden text-on-surface p-1">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 w-full bg-surface border-b border-surface-container flex flex-col gap-4 p-6 shadow-lg z-40">
+<a class="text-primary font-bold font-body-md text-body-md" href="index.html">Portfolio</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="services.html">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="process.html">Process</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="about.html">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#contact">Contact</a>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[700px] lg:min-h-screen flex items-center justify-center overflow-hidden px-4 bg-background hero-gradient">
+<div class="relative z-10 max-w-[1280px] mx-auto px-6 md:px-[64px] w-full text-center flex flex-col items-center text-on-surface">
+<div class="flex flex-col items-center space-y-6">
+<div class="flex flex-wrap items-center justify-center relative">
+<h1 class="font-display-lg text-[32px] sm:text-[40px] md:text-[56px] lg:text-[72px] font-extrabold leading-tight tracking-tight uppercase">
+WE PROVIDE <span class="text-primary-container">SOLUTIONS</span>
+</h1>
+<span class="font-headline-md text-[24px] sm:text-[30px] md:text-[42px] lg:text-[50px] font-normal ms-2 md:ms-4 mt-1 md:mt-2 italic text-primary">Engineered</span>
+</div>
+<p class="mt-6 max-w-[90%] sm:max-w-[600px] font-body-lg text-body-lg text-on-surface-variant">
+Expert IT strategies, custom software, and scalable solutions tailored to drive your business forward.
+</p>
+</div>
+<div class="flex flex-wrap gap-4 justify-center mt-10">
+<a href="https://wa.me/919048355792?text=Hello!%20I%20would%20like%20to%20schedule%20a%20consultation%20with%20Lift%20In%20Work%20Tech." target="_blank" rel="noopener noreferrer" class="bg-primary-container text-white px-8 py-4 rounded font-button text-button hover:scale-105 active:scale-95 transition-all shadow-lg shadow-primary-container/20 flex items-center justify-center">
+Let's Start
+</a>
+<button class="border border-on-surface text-on-surface hover:bg-surface-container-high px-8 py-4 rounded font-button text-button transition-all">
+Explore Now
+</button>
+</div>
+</div>
+</section>
+
+<!-- Strategy & Vision Section -->
+<section class="bg-surface py-stack-xl max-w-[1280px] mx-auto px-6 md:px-[64px]">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="flex justify-center">
+<img alt="Laptop Mockup" title="Strategy Layout" class="object-contain w-full max-w-[540px] rounded-xl custom-shadow border border-surface-container" src="assets/laptop_mockup.png"/>
+</div>
+<div class="space-y-6">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest">Our Strategy</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface leading-tight uppercase">
+OUR STRATEGY <br/> YOUR VISION
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+At Lift In Work Tech, we blend innovative strategy with your business vision to build impactful digital solutions. From design to deployment, our team crafts scalable web development services and branding experiences that drive results. Your goals guide our every move, and we turn ideas into powerful digital reality with expert digital marketing services.
+</p>
+<div class="pt-2">
+<button class="bg-primary-container text-white px-8 py-3.5 rounded font-button text-button hover:scale-105 active:scale-95 transition-all">
+Explore Services
+</button>
+</div>
+<!-- Stats Row -->
+<div class="flex flex-wrap items-center gap-6 pt-8 border-t border-surface-container">
+<div class="flex gap-2 items-center">
+  <span class="text-primary-container"><span class="material-symbols-outlined text-3xl">star</span></span>
+  <div class="flex flex-col">
+    <div class="text-yellow-500 font-bold">★★★★☆</div>
+    <span class="font-label-caps text-label-caps text-on-surface-variant">4.8 Ratings</span>
+  </div>
+</div>
+<div class="inline-flex justify-center items-center border border-surface-container text-on-surface text-[12px] font-label-caps">
+  <div class="text-center px-4 py-2 border-r border-surface-container">
+    <div class="font-bold text-primary">4+</div>
+    <div>Experience</div>
+  </div>
+  <div class="text-center px-4 py-2 border-r border-surface-container">
+    <div class="font-bold text-primary">50+</div>
+    <div>Clients</div>
+  </div>
+  <div class="text-center px-4 py-2">
+    <div class="font-bold text-primary">3</div>
+    <div>Branches</div>
+  </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Core Services -->
+<section class="py-stack-xl bg-inverse-surface text-surface relative">
+<div class="max-w-[1280px] mx-auto px-6 md:px-[64px] relative z-10">
+<div class="text-center max-w-3xl mx-auto mb-stack-xl">
+<span class="font-label-caps text-label-caps text-primary-fixed-dim uppercase tracking-widest block mb-4">How we deliver Results</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-white mb-6 uppercase">Our Core Expertise</h2>
+<p class="text-surface-variant font-body-lg">
+We follow a collaborative, data-driven approach that ensures every solution is aligned with your business goals. From deep discovery and agile web development to continuous digital marketing, our process is built for impact.
+</p>
+</div>
+<!-- Service Cards Horizontal Slider / List -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Slide 1: Strategy -->
+<div class="relative bg-surface-container-lowest text-on-surface border border-surface-container rounded-xl overflow-hidden shadow-lg p-8 flex flex-col justify-between min-h-[380px] hover:-translate-y-2 transition-transform duration-300">
+  <div class="space-y-4">
+    <span class="font-label-caps text-primary uppercase">01 / Strategy</span>
+    <h3 class="font-headline-md text-[24px] font-bold text-on-surface">Business Strategy</h3>
+    <p class="text-on-surface-variant font-body-md">
+      We begin with a deep understanding of your business objectives. We align our digital solution roadmap with your brand's goals, audience behavior, and industry trends.
+    </p>
+  </div>
+  <div class="pt-6">
+    <a href="services.html" class="text-primary font-button text-button inline-flex items-center gap-2 group">
+      Learn More <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+    </a>
+  </div>
+</div>
+<!-- Slide 2: Ideation -->
+<div class="relative bg-surface-container-lowest text-on-surface border border-surface-container rounded-xl overflow-hidden shadow-lg p-8 flex flex-col justify-between min-h-[380px] hover:-translate-y-2 transition-transform duration-300">
+  <div class="space-y-4">
+    <span class="font-label-caps text-primary uppercase">02 / Ideation</span>
+    <h3 class="font-headline-md text-[24px] font-bold text-on-surface">UI/UX Designing</h3>
+    <p class="text-on-surface-variant font-body-md">
+      We blend creativity with functionality to design responsive, user-friendly interfaces that tell your story, wireframe interactions, and enhance user engagement.
+    </p>
+  </div>
+  <div class="pt-6">
+    <a href="services.html" class="text-primary font-button text-button inline-flex items-center gap-2 group">
+      Learn More <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+    </a>
+  </div>
+</div>
+<!-- Slide 3: Development -->
+<div class="relative bg-surface-container-lowest text-on-surface border border-surface-container rounded-xl overflow-hidden shadow-lg p-8 flex flex-col justify-between min-h-[380px] hover:-translate-y-2 transition-transform duration-300">
+  <div class="space-y-4">
+    <span class="font-label-caps text-primary uppercase">03 / Engineering</span>
+    <h3 class="font-headline-md text-[24px] font-bold text-on-surface">Web Development</h3>
+    <p class="text-on-surface-variant font-body-md">
+      We build scalable, high-performance web applications using modern stacks. Rigorous QA, device compatibility, and speed optimization ensure seamless operations.
+    </p>
+  </div>
+  <div class="pt-6">
+    <a href="services.html" class="text-primary font-button text-button inline-flex items-center gap-2 group">
+      Learn More <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+    </a>
+  </div>
+</div>
+<!-- Slide 4: Marketing -->
+<div class="relative bg-surface-container-lowest text-on-surface border border-surface-container rounded-xl overflow-hidden shadow-lg p-8 flex flex-col justify-between min-h-[380px] hover:-translate-y-2 transition-transform duration-300">
+  <div class="space-y-4">
+    <span class="font-label-caps text-primary uppercase">04 / Growth</span>
+    <h3 class="font-headline-md text-[24px] font-bold text-on-surface">Digital Marketing</h3>
+    <p class="text-on-surface-variant font-body-md">
+      Grow your brand's digital visibility and boost conversions. We employ data-backed SEO, social strategies, and search campaigns that deliver long-term growth.
+    </p>
+  </div>
+  <div class="pt-6">
+    <a href="services.html" class="text-primary font-button text-button inline-flex items-center gap-2 group">
+      Learn More <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+    </a>
+  </div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Key Features (Bento Grid) -->
+<section class="py-stack-xl max-w-[1280px] mx-auto px-6 md:px-[64px]">
+<div class="mb-stack-lg space-y-4 text-center max-w-2xl mx-auto">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest">Why Lift In Work Tech</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg leading-tight uppercase">Guiding you through digital Innovation</h2>
+<p class="font-body-md text-on-surface-variant">We combine strategy, design, and technology to help you embrace innovation with confidence.</p>
+</div>
+<!-- Bento Grid Container -->
+<div class="grid grid-cols-12 gap-6">
+<!-- Quick Result Card -->
+<div class="col-span-12 lg:col-span-8 p-8 bg-gradient-to-br from-primary/10 to-primary/5 border border-surface-container rounded-xl flex flex-col justify-between min-h-[300px]">
+  <div class="space-y-4">
+    <span class="font-label-caps text-primary uppercase tracking-wider">Fast Delivery</span>
+    <h3 class="font-headline-md text-[32px] font-bold text-on-surface leading-tight">Quick Result</h3>
+    <p class="text-on-surface-variant font-body-lg max-w-xl">
+      Average time to create a website built fast without compromising quality or performance.
+    </p>
+  </div>
+  <div class="flex items-center gap-2 border border-primary/30 w-max px-6 py-2 rounded-xl mt-6 bg-surface">
+    <span class="font-display-lg text-primary text-[48px] font-bold leading-none">1</span>
+    <span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Week Delivery</span>
+  </div>
+</div>
+<!-- Ratings Card -->
+<div class="col-span-12 lg:col-span-4 p-8 bg-surface-container border border-surface-container rounded-xl flex flex-col justify-between min-h-[300px]">
+  <div class="space-y-4">
+    <h4 class="font-headline-lg text-[48px] font-bold text-on-surface leading-none">4.8 <span class="text-lg text-on-surface-variant font-normal">Stars</span></h4>
+    <p class="text-on-surface-variant font-body-md leading-relaxed">
+      Our high client ratings reflect the trust we have earned through quality work and consistent result delivery.
+    </p>
+  </div>
+</div>
+<!-- Boost Traffic Card -->
+<div class="col-span-12 lg:col-span-4 p-8 bg-surface-container border border-surface-container rounded-xl flex flex-col justify-between min-h-[340px] overflow-hidden relative">
+  <div class="space-y-4 z-10 relative">
+    <h3 class="font-headline-md text-[24px] font-bold text-on-surface uppercase">Boost Traffic & Sales</h3>
+    <p class="text-on-surface-variant font-body-md max-w-[200px]">
+      Grow your brand's digital visibility and boost conversions with our proven marketing strategies.
+    </p>
+  </div>
+  <div class="absolute right-0 bottom-0 w-[180px] h-auto opacity-80 z-0">
+    <img alt="Traffic boost icon" class="w-full h-auto object-contain" src="assets/boost_traffic.png" />
+  </div>
+</div>
+<!-- Quick Reply Card -->
+<div class="col-span-12 lg:col-span-5 p-8 bg-surface-container border border-surface-container rounded-xl flex flex-col justify-between min-h-[340px] overflow-hidden relative">
+  <div class="space-y-4 z-10 relative">
+    <h3 class="font-headline-md text-[24px] font-bold text-on-surface uppercase">Quick Reply</h3>
+    <p class="text-on-surface-variant font-body-md max-w-[220px]">
+      Fast responses that keep your ideas moving forward without interruption.
+    </p>
+    <div class="flex items-center gap-2 border border-surface-container-high w-max px-4 py-1.5 rounded-lg bg-surface">
+      <span class="font-bold text-primary">3</span>
+      <span class="font-label-caps text-label-caps">Hours response time</span>
+    </div>
+  </div>
+  <div class="absolute right-2 bottom-2 w-[140px] h-auto z-0 opacity-90">
+    <img alt="Quick reply icon" class="w-full h-auto object-contain" src="assets/quick_reply.png" />
+  </div>
+</div>
+<!-- Premium Support Card -->
+<div class="col-span-12 lg:col-span-3 p-8 bg-primary-container text-white rounded-xl flex flex-col justify-between min-h-[340px]">
+  <div class="space-y-4">
+    <h3 class="font-headline-md text-[24px] font-bold text-white uppercase">Premium Support</h3>
+    <p class="text-white/80 font-body-sm leading-relaxed">
+      Reach out anytime for expert help and instant assistance, keeping your digital journey seamless.
+    </p>
+  </div>
+  <div class="pt-6">
+    <button class="bg-white text-primary font-button text-button px-6 py-2.5 rounded hover:bg-surface transition-colors w-full">
+      Get Started
+    </button>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="py-stack-xl bg-surface-container-low border-y border-surface-container">
+<div class="max-w-[1280px] mx-auto px-6 md:px-[64px]">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+<div class="flex flex-col items-center space-y-4">
+  <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center text-primary">
+    <span class="material-symbols-outlined text-3xl">groups</span>
+  </div>
+  <h3 class="font-headline-md text-[20px] font-bold text-on-surface">Expert Team</h3>
+  <p class="text-on-surface-variant font-body-md">Meticulous software engineers and designers dedicated to your project success.</p>
+</div>
+<div class="flex flex-col items-center space-y-4 border-y md:border-y-0 md:border-x border-surface-container py-8 md:py-0">
+  <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center text-primary">
+    <span class="material-symbols-outlined text-3xl">hub</span>
+  </div>
+  <h3 class="font-headline-md text-[20px] font-bold text-on-surface">Scalable Solutions</h3>
+  <p class="text-on-surface-variant font-body-md">Architectures built to support your growing traffic and scaling business goals.</p>
+</div>
+<div class="flex flex-col items-center space-y-4">
+  <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center text-primary">
+    <span class="material-symbols-outlined text-3xl">support_agent</span>
+  </div>
+  <h3 class="font-headline-md text-[20px] font-bold text-on-surface">24/7 Support</h3>
+  <p class="text-on-surface-variant font-body-md">Always available assistance and monitoring to ensure peak platform health.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Clients Logo Marquee -->
+<section class="py-stack-xl bg-surface overflow-hidden">
+<div class="max-w-[1280px] mx-auto px-6 md:px-[64px] mb-8 text-center">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Trusted by Industry Leaders</span>
+</div>
+<div class="relative w-full flex items-center overflow-hidden py-4 border-y border-surface-container">
+<!-- Moving container -->
+<div class="flex gap-16 animate-marquee whitespace-nowrap">
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">Caropticz</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">Arabian Smell</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">Powermec</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">VoxBridge</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">Vaitafe</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">EG Living</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">Persist Care</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">MetaMedicx</span>
+  <!-- Duplicate for infinite effect -->
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">Caropticz</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">Arabian Smell</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">Powermec</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">VoxBridge</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">Vaitafe</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">EG Living</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">Persist Care</span>
+  <span class="text-on-surface-variant/40 font-display-lg text-[24px] uppercase tracking-widest font-extrabold">MetaMedicx</span>
+</div>
+</div>
+</section>
+
+<!-- CTA Section -->
+<section id="contact" class="py-stack-xl max-w-[1280px] mx-auto px-6 md:px-[64px]">
+<div class="bg-primary-container rounded-3xl p-12 md:p-24 text-center text-white relative overflow-hidden custom-shadow">
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10">
+<span class="material-symbols-outlined text-[400px] -mr-32 -mt-32">trending_up</span>
+</div>
+<div class="relative z-10 space-y-8">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-white uppercase">Ready to Lift Your Brand?</h2>
+<p class="font-body-lg text-white/90 max-w-xl mx-auto">
+  Let's discuss how our engineered creativity can accelerate your digital future.
+</p>
+<a href="https://wa.me/919048355792?text=Hello!%20I%20would%20like%20to%20schedule%20a%20consultation%20with%20Lift%20In%20Work%20Tech." target="_blank" rel="noopener noreferrer" class="bg-white text-primary font-bold px-10 py-4 rounded font-button text-button hover:bg-surface transition-colors shadow-lg inline-block">
+  Schedule a Consultation
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-xl px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-stack-md bg-inverse-surface dark:bg-surface-container-lowest">
+<div class="flex flex-col gap-4 items-center md:items-start">
+<a href="index.html" class="flex items-center gap-2.5 group">
+  <svg class="h-8 w-auto" viewBox="0 0 160 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g transform="skewX(-22) translate(25, 0)">
+      <path d="M 20 20 L 20 80 L 75 80 L 75 20 L 100 80 L 100 20 L 125 80 L 125 20" 
+            stroke="#f26d21" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="10" />
+      <path d="M 47 35 L 47 70" 
+            stroke="#f26d21" stroke-width="12" stroke-linecap="square" />
+    </g>
+  </svg>
+  <div class="flex flex-col leading-none font-bold text-surface dark:text-on-surface font-headline-md tracking-tight">
+    <span class="text-[13px] uppercase font-extrabold tracking-wide">Lift In</span>
+    <span class="text-[13px] uppercase font-extrabold tracking-wide text-primary-container">Work Tech</span>
+  </div>
+</a>
+<p class="font-body-md text-body-md text-surface-dim dark:text-on-surface-variant text-center md:text-left">© 2024 Lift In Work Tech. Engineered Creativity.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-8 items-center">
+<div class="flex gap-6">
+<a class="text-surface-dim dark:text-on-surface-variant hover:text-white transition-colors font-label-caps text-label-caps uppercase" href="#">Privacy Policy</a>
+<a class="text-surface-dim dark:text-on-surface-variant hover:text-white transition-colors font-label-caps text-label-caps uppercase" href="#">Terms of Service</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded bg-white/10 flex items-center justify-center text-surface hover:bg-primary transition-all" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+<a class="w-10 h-10 rounded bg-white/10 flex items-center justify-center text-surface hover:bg-primary transition-all" href="#">
+<span class="material-symbols-outlined">hub</span>
+</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interactions for demo
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('mousedown', () => {
+                button.classList.add('scale-95');
+            });
+            button.addEventListener('mouseup', () => {
+                button.classList.remove('scale-95');
+            });
+            button.addEventListener('mouseleave', () => {
+                button.classList.remove('scale-95');
+            });
+        });
+
+        // Add a scroll effect for the header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-sm');
+                header.classList.add('h-16');
+                header.classList.remove('h-20');
+            } else {
+                header.classList.remove('shadow-sm');
+                header.classList.add('h-20');
+                header.classList.remove('h-16');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileMenuToggle && mobileMenu) {
+            mobileMenuToggle.addEventListener('click', (e) => {
+                e.stopPropagation();
+                mobileMenu.classList.toggle('hidden');
+            });
+            document.addEventListener('click', (e) => {
+                if (!mobileMenu.contains(e.target) && !mobileMenuToggle.contains(e.target)) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        }
+    </script>
+    
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919048355792?text=Hello!%20I%20would%20like%20to%20schedule%20a%20consultation%20with%20Lift%20In%20Work%20Tech." 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center justify-center group"
+       aria-label="Contact on WhatsApp">
+      <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.458L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.967C16.273 2.016 13.8 1.014 11.83 1.014c-5.437 0-9.863 4.371-9.867 9.8.001 1.94.507 3.834 1.47 5.514L2.344 20.89l4.303-1.736zm10.973-6.52c-.27-.135-1.595-.788-1.843-.877-.247-.09-.427-.135-.607.135-.18.27-.697.877-.854 1.057-.158.18-.315.202-.586.067-.27-.135-1.14-.42-2.172-1.34-1.03-.92-1.724-2.057-1.926-2.4-.202-.34-.022-.523.147-.691.153-.153.34-.395.51-.592.17-.197.226-.34.34-.564.114-.226.056-.427-.028-.592-.085-.165-.607-1.464-.83-2.006-.218-.526-.457-.453-.627-.461-.161-.008-.346-.01-.53-.01s-.484.07-.738.349c-.252.278-1.045 1.02-1.045 2.486 0 1.466 1.066 2.879 1.213 3.076.147.198 2.095 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.595-.652 1.82-.1.282-.564.226-1.549.169-1.687-.056-.135-.203-.225-.473-.361z"/>
+      </svg>
+      <span class="max-w-0 overflow-hidden group-hover:max-w-xs group-hover:ml-2 transition-all duration-300 font-body-md text-sm text-white font-bold whitespace-nowrap">
+        WhatsApp Us
+      </span>
+    </a>
+</body></html>
